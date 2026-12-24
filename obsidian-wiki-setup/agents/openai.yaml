@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian 知识库搭建"
+  short_description: "从空白建库到增量收录，保留原件、关联知识页并检查每条出处"
+  default_prompt: "请用 $obsidian-wiki-setup 检查我指定的知识库，列出适合收录的资料和拟改页面，先不写文件。"

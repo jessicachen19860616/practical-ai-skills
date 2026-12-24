@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 应用开发助手"
+  short_description: "从创建、接手应用到按功能开发、验收、合并与收工，保留关键决策"
+  default_prompt: "请用 $ai-app-development 接手这个项目，先只读梳理已有功能和待核实问题，不改代码。"

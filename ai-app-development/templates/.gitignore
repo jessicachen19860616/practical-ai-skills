@@ -1,0 +1,4 @@
+# 本地环境配置不进入版本库
+.env
+.env.*
+!.env.example
