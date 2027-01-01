@@ -8,7 +8,7 @@
 
 | 技能 | 它能帮你做什么 | 上手 | 独立下载 |
 | --- | --- | --- | --- |
-| [AI 应用开发助手](ai-app-development/README.md) | 先定需求和验收条件，改代码前核对旧决定，换个对话也能接着做。 | [指南](ai-app-development/README.md) · [案例](ai-app-development/examples/借书小本.md) | [下载 ZIP](https://github.com/jessicachen19860616/practical-ai-skills/releases/download/ai-app-development-v1.1.0/ai-app-development-v1.1.0.zip) |
+| [AI 应用开发助手](ai-app-development/README.md) | 先定需求和验收条件，改代码前核对旧决定，换个对话也能接着做。 | [指南](ai-app-development/README.md) · [案例](ai-app-development/examples/借书小本.md) | [下载 v1.3.2 ZIP](https://github.com/jessicachen19860616/practical-ai-skills/releases/download/ai-app-development-v1.3.2/ai-app-development-v1.3.2.zip) |
 | [Obsidian 知识库搭建](obsidian-wiki-setup/README.md) | 把资料整理成相互关联的笔记，保留原件，查到结论后能点回出处。 | [指南](obsidian-wiki-setup/README.md) · [案例](obsidian-wiki-setup/examples/读书会样例.md) | [下载 ZIP](https://github.com/jessicachen19860616/practical-ai-skills/releases/download/obsidian-wiki-setup-v1.0.0/obsidian-wiki-setup-v1.0.0.zip) |
 
 ## 三步开始
@@ -21,7 +21,7 @@
 
 ### AI 应用开发助手
 
-新建项目先约定首版范围。接手老项目先在原目录梳理现状。开发新功能时，先看计划，做完自测，再由你验收和决定是否合并。
+先看现有工具能解决多少，再用一次真实任务定下首版。开工前逐项检查需求有没有排进计划。涉及界面时，从你平常打开应用的地方走一遍，对照原设计验收。
 
 > $ai-app-development 我想做一个应用，先帮我理清需求。一次问一个关键问题，最后列出第一版做什么、暂时不做什么、怎样验收。只讨论，不写文件。
 
